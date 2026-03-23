@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="hr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neatly — Web stranice & Landing pageovi</title>
+  <meta name="description" content="Izrađujemo moderne web stranice i landing pageove koji pretvaraju posjetitelje u klijente.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100;200;300;400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="logo">Neatly</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#services" data-hr="Usluge" data-en="Services">Usluge</a>
+      <a href="#work" data-hr="Projekti" data-en="Work">Projekti</a>
+      <a href="#testimonials" data-hr="Recenzije" data-en="Testimonials">Recenzije</a>
+      <a href="#faq" data-hr="FAQ" data-en="FAQ">FAQ</a>
+      <a href="#contact" data-hr="Kontakt" data-en="Contact">Kontakt</a>
+    </div>
+    <div class="nav-actions">
+      <button class="lang-switch" id="langSwitch" aria-label="Switch language">
+        <span class="lang-option active" data-lang="hr">HR</span>
+        <span class="lang-divider">/</span>
+        <span class="lang-option" data-lang="en">EN</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a href="#contact" class="btn btn-primary nav-cta" data-hr="Kontaktirajte nas" data-en="Get in touch">Kontaktirajte nas</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" data-hr="Usluge" data-en="Services">Usluge</a>
+    <a href="#work" data-hr="Projekti" data-en="Work">Projekti</a>
+    <a href="#testimonials" data-hr="Recenzije" data-en="Testimonials">Recenzije</a>
+    <a href="#faq" data-hr="FAQ" data-en="FAQ">FAQ</a>
+    <a href="#contact" data-hr="Kontakt" data-en="Contact">Kontakt</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-badge animate-in">
+      <span data-hr="Web dizajn & razvoj" data-en="Web design & development">Web dizajn & razvoj</span>
+    </div>
+    <h1 class="hero-title animate-in">
+      <span data-hr="Izrađujemo moderne web stranice" data-en="We build modern websites">Izrađujemo moderne web stranice</span><br>
+      <span data-hr="i landing pageove koji pretvaraju" data-en="and landing pages that turn">i landing pageove koji pretvaraju</span><br>
+      <span class="hero-highlight" data-hr="posjetitelje u klijente." data-en="visitors into clients.">posjetitelje u klijente.</span>
+    </h1>
+    <p class="hero-sub animate-in" data-hr="Pomažemo obrtima i poduzećima da izgrade snažnu online prisutnost s web stranicama koje stvarno donose rezultate." data-en="We help businesses build a strong online presence with websites that actually deliver results.">
+      Pomažemo obrtima i poduzećima da izgrade snažnu online prisutnost s web stranicama koje stvarno donose rezultate.
+    </p>
+    <div class="hero-ctas animate-in">
+      <a href="#contact" class="btn btn-primary btn-lg" data-hr="Započnite projekt" data-en="Start a project">Započnite projekt</a>
+      <a href="#work" class="btn btn-outline btn-lg" data-hr="Pogledajte radove" data-en="View our work">Pogledajte radove</a>
+    </div>
+    <div class="hero-scroll animate-in">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item animate-in">
+          <span class="stat-number" data-count="30">0</span><span class="stat-suffix">+</span>
+          <p data-hr="Izrađenih stranica" data-en="Websites built">Izrađenih stranica</p>
+        </div>
+        <div class="stat-item animate-in">
+          <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+          <p data-hr="Zadovoljnih klijenata" data-en="Satisfied clients">Zadovoljnih klijenata</p>
+        </div>
+        <div class="stat-item animate-in">
+          <span class="stat-number" data-count="3">0</span><span class="stat-suffix">x</span>
+          <p data-hr="Veća konverzija u prosjeku" data-en="Higher conversion on average">Veća konverzija u prosjeku</p>
+        </div>
+        <div class="stat-item animate-in">
+          <span class="stat-number" data-count="48">0</span><span class="stat-suffix">h</span>
+          <p data-hr="Prosječno vrijeme isporuke" data-en="Average delivery time">Prosječno vrijeme isporuke</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header animate-in">
+        <span class="section-tag" data-hr="Što radimo" data-en="What we do">Što radimo</span>
+        <h2 data-hr="Usluge prilagođene vašim potrebama" data-en="Services tailored to your needs">Usluge prilagođene vašim potrebama</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card animate-in">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <span class="service-number">01</span>
+          <h3 data-hr="Web stranice" data-en="Websites">Web stranice</h3>
+          <p data-hr="Izrađujemo responzivne, brze i moderne web stranice koje ostavljaju dojam. Od jednostavnih prezentacijskih stranica do kompleksnih web rješenja." data-en="We build responsive, fast, and modern websites that make an impression. From simple presentation sites to complex web solutions.">
+            Izrađujemo responzivne, brze i moderne web stranice koje ostavljaju dojam. Od jednostavnih prezentacijskih stranica do kompleksnih web rješenja.
+          </p>
+          <ul class="service-tags">
+            <li>Responsive dizajn</li>
+            <li>SEO optimizacija</li>
+            <li>CMS integracija</li>
+            <li data-hr="Brzo učitavanje" data-en="Fast loading">Brzo učitavanje</li>
+          </ul>
+        </div>
+        <div class="service-card animate-in">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <span class="service-number">02</span>
+          <h3>Landing pageovi</h3>
+          <p data-hr="Visoko konvertirajući landing pageovi dizajnirani za jednu stvar — pretvoriti posjetitelje u klijente. Savršeni za kampanje i promocije." data-en="High-converting landing pages designed for one thing — turning visitors into clients. Perfect for campaigns and promotions.">
+            Visoko konvertirajući landing pageovi dizajnirani za jednu stvar — pretvoriti posjetitelje u klijente. Savršeni za kampanje i promocije.
+          </p>
+          <ul class="service-tags">
+            <li data-hr="A/B testiranje" data-en="A/B testing">A/B testiranje</li>
+            <li data-hr="Optimizacija konverzija" data-en="Conversion optimization">Optimizacija konverzija</li>
+            <li>Analytics</li>
+            <li data-hr="Brza isporuka" data-en="Fast delivery">Brza isporuka</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header animate-in">
+        <span class="section-tag" data-hr="Kako radimo" data-en="How we work">Kako radimo</span>
+        <h2 data-hr="Jednostavan proces, izvrsni rezultati" data-en="Simple process, outstanding results">Jednostavan proces, izvrsni rezultati</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step animate-in">
+          <div class="step-number">01</div>
+          <h3 data-hr="Razgovor" data-en="Discovery">Razgovor</h3>
+          <p data-hr="Upoznajemo vaš biznis, ciljeve i ciljanu publiku. Definiramo opseg projekta i strategiju." data-en="We learn about your business, goals, and target audience. We define the project scope and strategy.">
+            Upoznajemo vaš biznis, ciljeve i ciljanu publiku. Definiramo opseg projekta i strategiju.
+          </p>
+        </div>
+        <div class="process-connector animate-in">
+          <svg width="40" height="24" viewBox="0 0 40 24"><path d="M0 12h36M30 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="process-step animate-in">
+          <div class="step-number">02</div>
+          <h3 data-hr="Dizajn" data-en="Design">Dizajn</h3>
+          <p data-hr="Kreiramo vizualni identitet stranice — wireframeove, mockupe i interaktivne prototipe." data-en="We create the visual identity — wireframes, mockups, and interactive prototypes.">
+            Kreiramo vizualni identitet stranice — wireframeove, mockupe i interaktivne prototipe.
+          </p>
+        </div>
+        <div class="process-connector animate-in">
+          <svg width="40" height="24" viewBox="0 0 40 24"><path d="M0 12h36M30 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="process-step animate-in">
+          <div class="step-number">03</div>
+          <h3 data-hr="Razvoj" data-en="Development">Razvoj</h3>
+          <p data-hr="Pretvaramo dizajn u kod. Svaka stranica je brza, responzivna i optimizirana za tražilice." data-en="We turn design into code. Every page is fast, responsive, and SEO-optimized.">
+            Pretvaramo dizajn u kod. Svaka stranica je brza, responzivna i optimizirana za tražilice.
+          </p>
+        </div>
+        <div class="process-connector animate-in">
+          <svg width="40" height="24" viewBox="0 0 40 24"><path d="M0 12h36M30 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="process-step animate-in">
+          <div class="step-number">04</div>
+          <h3 data-hr="Lansiranje" data-en="Launch">Lansiranje</h3>
+          <p data-hr="Testiramo sve, lansiramo stranicu i osiguravamo da sve radi besprijekorno." data-en="We test everything, launch the site, and make sure it all runs flawlessly.">
+            Testiramo sve, lansiramo stranicu i osiguravamo da sve radi besprijekorno.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / PORTFOLIO -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header animate-in">
+        <span class="section-tag" data-hr="Naši radovi" data-en="Our work">Naši radovi</span>
+        <h2 data-hr="Projekti koji govore sami za sebe" data-en="Projects that speak for themselves">Projekti koji govore sami za sebe</h2>
+      </div>
+      <div class="work-grid">
+        <a href="#" class="work-card work-card-large animate-in">
+          <div class="work-card-image">
+            <div class="work-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+          </div>
+          <div class="work-card-info">
+            <span class="work-tag" data-hr="Uskoro" data-en="Coming soon">Uskoro</span>
+            <h3 data-hr="Projekt u izradi" data-en="Project in progress">Projekt u izradi</h3>
+            <p data-hr="Web stranica · 2026" data-en="Website · 2026">Web stranica · 2026</p>
+          </div>
+        </a>
+        <div class="work-card work-card-cta animate-in">
+          <div class="work-cta-content">
+            <h3 data-hr="Vaš projekt može biti sljedeći." data-en="Your project could be next.">Vaš projekt može biti sljedeći.</h3>
+            <a href="#contact" class="btn btn-primary" data-hr="Započnite projekt" data-en="Start a project">Započnite projekt</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header animate-in">
+        <span class="section-tag" data-hr="Recenzije" data-en="Testimonials">Recenzije</span>
+        <h2 data-hr="Što naši klijenti kažu" data-en="What our clients say">Što naši klijenti kažu</h2>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testimonial-card animate-in">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote data-hr="&ldquo;Neatly tim je napravio fantastičan posao. Naša nova web stranica izgleda profesionalno i već vidimo povećanje upita od novih klijenata. Preporučujemo svima!&rdquo;" data-en="&ldquo;The Neatly team did a fantastic job. Our new website looks professional and we're already seeing more inquiries from new clients. Highly recommended!&rdquo;">
+            &ldquo;Neatly tim je napravio fantastičan posao. Naša nova web stranica izgleda profesionalno i već vidimo povećanje upita od novih klijenata. Preporučujemo svima!&rdquo;
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MK</div>
+            <div>
+              <strong>Marko K.</strong>
+              <span data-hr="Vlasnik obrta" data-en="Business owner">Vlasnik obrta</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate-in">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote data-hr="&ldquo;Brza komunikacija, čist dizajn i stranica koja se učitava munjevito. Točno ono što nam je trebalo za naš servis. Sve preporuke!&rdquo;" data-en="&ldquo;Fast communication, clean design, and a lightning-fast loading site. Exactly what we needed for our service business. Highly recommended!&rdquo;">
+            &ldquo;Brza komunikacija, čist dizajn i stranica koja se učitava munjevito. Točno ono što nam je trebalo za naš servis. Sve preporuke!&rdquo;
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AP</div>
+            <div>
+              <strong>Ana P.</strong>
+              <span data-hr="Direktorica" data-en="Director">Direktorica</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate-in">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote data-hr="&ldquo;Naš landing page je udvostručio broj prijava u prvom mjesecu. Profesionalan pristup od prvog poziva do finalnog proizvoda. Iznad svih očekivanja.&rdquo;" data-en="&ldquo;Our landing page doubled sign-ups in the first month. Professional approach from the first call to the final product. Above all expectations.&rdquo;">
+            &ldquo;Naš landing page je udvostručio broj prijava u prvom mjesecu. Profesionalan pristup od prvog poziva do finalnog proizvoda. Iznad svih očekivanja.&rdquo;
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">IT</div>
+            <div>
+              <strong>Ivan T.</strong>
+              <span data-hr="Poduzetnik" data-en="Entrepreneur">Poduzetnik</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header animate-in">
+        <span class="section-tag" data-hr="Česta pitanja" data-en="FAQ">Česta pitanja</span>
+        <h2 data-hr="Imate pitanja? Imamo odgovore." data-en="Have questions? We have answers.">Imate pitanja? Imamo odgovore.</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item animate-in">
+          <button class="faq-question">
+            <span data-hr="Koliko košta izrada web stranice?" data-en="How much does a website cost?">Koliko košta izrada web stranice?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-hr="Cijena ovisi o opsegu projekta, broju stranica i specifičnim zahtjevima. Kontaktirajte nas za besplatnu procjenu — svaki projekt je jedinstven i cijenimo ga prema vašim potrebama." data-en="The price depends on the project scope, number of pages, and specific requirements. Contact us for a free estimate — every project is unique and we price it according to your needs.">
+              Cijena ovisi o opsegu projekta, broju stranica i specifičnim zahtjevima. Kontaktirajte nas za besplatnu procjenu — svaki projekt je jedinstven i cijenimo ga prema vašim potrebama.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item animate-in">
+          <button class="faq-question">
+            <span data-hr="Koliko dugo traje izrada?" data-en="How long does it take?">Koliko dugo traje izrada?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-hr="Jednostavniji projekti (landing page) mogu biti gotovi za 48 sati. Kompleksnije web stranice obično traju 1-3 tjedna, ovisno o zahtjevima i opsegu." data-en="Simpler projects (landing pages) can be done in 48 hours. More complex websites usually take 1-3 weeks, depending on requirements and scope.">
+              Jednostavniji projekti (landing page) mogu biti gotovi za 48 sati. Kompleksnije web stranice obično traju 1-3 tjedna, ovisno o zahtjevima i opsegu.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item animate-in">
+          <button class="faq-question">
+            <span data-hr="Mogu li sam uređivati sadržaj nakon izrade?" data-en="Can I edit the content myself after launch?">Mogu li sam uređivati sadržaj nakon izrade?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-hr="Da! Integriramo CMS sustave koji vam omogućuju jednostavno uređivanje teksta, slika i sadržaja bez tehničkog znanja." data-en="Yes! We integrate CMS systems that allow you to easily edit text, images, and content without technical knowledge.">
+              Da! Integriramo CMS sustave koji vam omogućuju jednostavno uređivanje teksta, slika i sadržaja bez tehničkog znanja.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item animate-in">
+          <button class="faq-question">
+            <span data-hr="Nudite li održavanje web stranice?" data-en="Do you offer website maintenance?">Nudite li održavanje web stranice?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-hr="Naravno. Nudimo pakete održavanja koji uključuju ažuriranja, sigurnosne zakrpe, backup i tehničku podršku." data-en="Of course. We offer maintenance packages that include updates, security patches, backups, and technical support.">
+              Naravno. Nudimo pakete održavanja koji uključuju ažuriranja, sigurnosne zakrpe, backup i tehničku podršku.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item animate-in">
+          <button class="faq-question">
+            <span data-hr="Hoće li stranica biti optimizirana za mobilne uređaje?" data-en="Will the site be optimized for mobile devices?">Hoće li stranica biti optimizirana za mobilne uređaje?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-hr="Apsolutno. Svaka stranica koju izrađujemo je fully responsive — savršeno se prilagođava svim veličinama ekrana, od mobitela do desktopa." data-en="Absolutely. Every page we build is fully responsive — it perfectly adapts to all screen sizes, from mobile to desktop.">
+              Apsolutno. Svaka stranica koju izrađujemo je fully responsive — savršeno se prilagođava svim veličinama ekrana, od mobitela do desktopa.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-content animate-in">
+        <h2 data-hr="Spremni za novu web stranicu?" data-en="Ready for a new website?">Spremni za novu web stranicu?</h2>
+        <p data-hr="Javite nam se i razgovarajmo o vašem projektu. Besplatna konzultacija, bez obaveza." data-en="Get in touch and let's talk about your project. Free consultation, no obligations.">
+          Javite nam se i razgovarajmo o vašem projektu. Besplatna konzultacija, bez obaveza.
+        </p>
+        <a href="#contact" class="btn btn-primary btn-lg" data-hr="Započnite projekt" data-en="Start a project">Započnite projekt</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">Neatly</a>
+          <p data-hr="Izrađujemo moderne web stranice i landing pageove koji pretvaraju posjetitelje u klijente." data-en="We build modern websites and landing pages that turn visitors into clients.">
+            Izrađujemo moderne web stranice i landing pageove koji pretvaraju posjetitelje u klijente.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4 data-hr="Navigacija" data-en="Navigation">Navigacija</h4>
+          <a href="#services" data-hr="Usluge" data-en="Services">Usluge</a>
+          <a href="#work" data-hr="Projekti" data-en="Work">Projekti</a>
+          <a href="#testimonials" data-hr="Recenzije" data-en="Testimonials">Recenzije</a>
+          <a href="#faq" data-hr="FAQ" data-en="FAQ">FAQ</a>
+        </div>
+        <div class="footer-contact">
+          <h4 data-hr="Kontakt" data-en="Contact">Kontakt</h4>
+          <a href="mailto:hello@neatly.hr">hello@neatly.hr</a>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Neatly. <span data-hr="Sva prava pridržana." data-en="All rights reserved.">Sva prava pridržana.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
